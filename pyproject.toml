@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sport-health-mcp"
+version = "0.1.0"
+description = "Local-first MCP server for Huawei Health activity analysis"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = ["mcp[cli]>=2.0,<3"]
+
+[project.urls]
+Homepage = "https://github.com/LiPeee1/sport-health-mcp"
+Repository = "https://github.com/LiPeee1/sport-health-mcp"
+Issues = "https://github.com/LiPeee1/sport-health-mcp/issues"
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.8"]
+
+[project.scripts]
+sport-health-mcp = "sport_health_mcp.server:main"
+sport-health-inspect = "sport_health_mcp.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/sport_health_mcp"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

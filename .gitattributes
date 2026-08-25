@@ -1,0 +1,8 @@
+* text=auto eol=lf
+
+HUAWEI_HEALTH_*/ export-ignore
+.sport-health-cache/ export-ignore
+.test-tmp/ export-ignore
+.test-runtime/ export-ignore
+.venv*/ export-ignore
+reports/ export-ignore

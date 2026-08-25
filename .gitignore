@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv*/
+.test-tmp/
+.test-runtime/
+pytest-cache-files-*/
+dist/
+build/
+*.egg-info/
+.sport-health-cache/
+HUAWEI_HEALTH_*/
+.env
+*.log
+*.jsonl
+reports/
